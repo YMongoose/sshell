@@ -17,7 +17,11 @@ Only a salted Argon2id verifier is kept in the operating system credential store
 
 ## Updates
 
-Starting with v0.2.0, use **Settings → Application updates** to check for new versions. Automatic checks run at startup and every six hours and can be disabled. Downloading an update requires your approval. Installation happens after you close the client normally; active sessions and unsaved edits are not interrupted automatically. The next ordinary launch uses the new version.
+Starting with v0.2.0, use **Settings → Application updates** to check for new versions. Automatic checks run at startup and every six hours and can be disabled. Downloading an update requires your approval.
+
+Starting with v0.2.14, after the download is verified, choose **Restart now** or **Update when I close**. Restarting follows the normal connection and unsaved-file confirmations, installs the update after the old process exits, and opens the new version. Cancelling exit cancels the restart and keeps the update scheduled for ordinary exit. You can also restart later from the update settings.
+
+With deferred installation, keep working and close the client normally when ready. It updates and stays closed until you launch it again. Updating from a version older than v0.2.14 still follows that older client's update flow.
 
 Keep the executable in a writable folder. Hosts, preferences and encrypted credentials are stored separately on the device and are not included in release files.
 
